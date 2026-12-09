@@ -45,6 +45,8 @@ Roles: `kick` `snare` `hat` `clap` `rim` `bass` `chords` `lead` `pad` `fx`. Defa
 - `kalimba` (bass/chords/lead/pad/fx): thumb piano, soft metallic plucks
 - `harp` (bass/chords/lead/pad/fx): concert harp, glassy plucks
 - `bells` (bass/chords/lead/pad/fx): glassy bell, celesta and music box
+- `vibraphone` (bass/chords/lead/pad/fx): vibraphone, warm metal bars with a soft ring (jazz, lo-fi, neo-soul)
+- `glockenspiel` (bass/chords/lead/pad/fx): glockenspiel, bright high steel bars, sparkling melodies; sounds G5–C8, so write it at octave 5 or 6
 - `strings` (bass/chords/lead/pad/fx): real string section, lush and bowed
 - `cello` (bass/chords/lead/pad/fx): cello section, warm and low
 - `brass` (bass/chords/lead/pad/fx): real brass section: trumpet, horn, trombone
@@ -65,6 +67,8 @@ Roles: `kick` `snare` `hat` `clap` `rim` `bass` `chords` `lead` `pad` `fx`. Defa
 - `pluck` (bass/chords/lead/pad/fx): short bright synth pluck
 - `stab` (bass/chords/lead/pad/fx): punchy chord stab (house, garage)
 - `arp` (bass/chords/lead/pad/fx): tight percussive arp synth
+- `tenor_sax` (bass/chords/lead/pad/fx): tenor saxophone, breathy and warm, no vibrato (jazz, soul, lo-fi); Ab2–E6
+- `vocal_chops` (bass/chords/lead/pad/fx): chopped female vocal syllables, dry, pitched to the part (pop, house, future bass hooks); sung E3–B3, so keep it at octave 3 or 4
 - `kit_bd` (kick/fx): acoustic kick drum, real room
 - `kit_sd` (snare/fx): acoustic snare, crisp
 - `kit_rim` (rim/fx): acoustic cross-stick
@@ -75,6 +79,14 @@ Roles: `kick` `snare` `hat` `clap` `rim` `bass` `chords` `lead` `pad` `fx`. Defa
 - `perc_cowbell` (rim/fx): cowbell
 - `perc_tamb` (hat/fx): tambourine
 - `perc_sh` (hat/fx): shaker
+- `gong` (fx): orchestral gong, a deep shimmering crash for big moments and transitions
+- `timpani` (kick/fx): concert timpani hit, a deep booming drum for builds, drops and cinematic moments
+- `boombap_bd` (kick/fx): boom-bap kick, round and dusty (Sonic Pi, CC0)
+- `boombap_sd` (snare/fx): boom-bap snare, crunchy and dry (Sonic Pi, CC0)
+- `boombap_hh` (hat/fx): boom-bap closed hat, crisp (Sonic Pi, CC0)
+- `electro_bd` (kick/fx): electro 808-style kick, long and booming (Sonic Pi, CC0)
+- `electro_sd` (snare/fx): electro snare, snappy and bright (Sonic Pi, CC0)
+- `electro_hh` (hat/fx): electro closed hat, a short tick (Sonic Pi, CC0)
 
 [pending pack] sounds play a synthesized stand-in until their sample pack lands; fine to use.
 
