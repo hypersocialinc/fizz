@@ -342,7 +342,7 @@ section "sweep" bars=8
 
 ## 20. Sidechain feel
 
-How: `mix club`; no depth/target control
+How: `duck=0.6` on the layers that pump: the section's kick dips them, `duckrelease=` sets the swell back (house, trance, future bass)
 
 ```fizz
 fizz score v1
@@ -350,10 +350,13 @@ bpm 124
 key A minor
 mix club
 
+# duck=0.6: each kick pulls the layer to 40% and it swells back over duckrelease
+# (seconds; the preset's when unset). duck=0 keeps a part steady the preset would duck.
 section "pump" bars=4
   chords: i:2 VI:2
   kick 909_bd : x... x... x... x...
-  pad warm_pad lfo=gain,0.3,0.8,0.25 : x___ ____ ____ ____
+  chords epiano duck=0.6 duckrelease=0.2 : x___ ____ ____ ____
+  pad warm_pad duck=0.5 : x___ ____ ____ ____
   bass analog_bass : ..x. ..x. ..x. ..x.
 ```
 

@@ -30,7 +30,7 @@ type Layer = {
   width?: number;           // 0–1 stereo width (Strudel jux)
   lfo?: { param: string; min: number; max: number; bars: number };  // one slow sweep of one fx
   fx?: { gain?, lpf?, hpf?, lpq?, room?, size?, delay?, pan?, crush?, shape?, attack?, release?,
-         lpenv?, lpattack?, lpdecay?, lpsustain?, lprelease?, chorus?, tremolo?, tremrate?, delaytime?, delayfeedback? };
+         lpenv?, lpattack?, lpdecay?, lpsustain?, lprelease?, chorus?, tremolo?, tremrate?, delaytime?, delayfeedback?, duck?, duckrelease? };
 };
 ```
 
@@ -231,7 +231,7 @@ plays exactly as before. The engine card (`fizz-v1-the-engine-plays-it`) builds 
 | `E_DEGREE` | `sections[0].layers[0].pattern` | degree 8 is out of the scale; degrees run 1–7, write 1' for the octave above and 7, for the 7th below |
 | `E_PITCH_ON_DRUM` | `sections[0].layers[0].pattern` | "1" is a pitch but 909_bd is unpitched; drum layers use x, X and . |
 | `E_HOLD` | `sections[0].layers[0].pattern` | the bar, step 4: "_" after "." holds nothing ("X_._"). To rest write "X_..", to re-hit write "X_.X", to keep ringing write "X___" |
-| `E_FX_UNKNOWN` | `sections[0].layers[0].fx.reverb` | unknown fx "reverb"; fx are gain, lpf, hpf, lpq, room, size, delay, pan, crush, shape, attack, release, lpenv, lpattack, lpdecay, lpsustain, lprelease, chorus, tremolo, tremrate, delaytime, delayfeedback |
+| `E_FX_UNKNOWN` | `sections[0].layers[0].fx.reverb` | unknown fx "reverb"; fx are gain, lpf, hpf, lpq, room, size, delay, pan, crush, shape, attack, release, lpenv, lpattack, lpdecay, lpsustain, lprelease, chorus, tremolo, tremrate, delaytime, delayfeedback, duck, duckrelease |
 | `E_FX_RANGE` | `sections[0].layers[0].fx.lpf` | fx.lpf is 50000; lpf runs 20–20000 (low-pass cutoff in Hz; lower = darker) |
 | `E_RANGE` | `sections[0].layers[0].chance` | chance is 2; it runs 0–1 |
 | `E_LPENV_SWEEP` | `sections[0].layers[0].fx.lpenv` | lpenv moves the low-pass on every note, so the lpf can't also have an lfo or ramp; drop one |

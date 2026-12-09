@@ -125,3 +125,5 @@ Fine-tuning on top of the mix intent, as `name=value` on a layer line.
 | `tremrate` | 0.1–20 | tremolo speed in Hz, 5 when unset (Strudel tremolo) |
 | `delaytime` | 0.03125–1 | delay time as a fraction of a bar: 0.1875 dotted eighth (the default), 0.25 quarter, 0.125 eighth |
 | `delayfeedback` | 0–0.9 | delay feedback: how much each echo repeats; 0.5 unmixed, the preset's when mixed, if unset |
+| `duck` | 0–0.95 | how far the layer dips under each kick of its section: 0.5 half level, 0 never (bass and pads duck by the mix preset when unset) |
+| `duckrelease` | 0.03–1 | seconds the layer takes to come back after a kick's duck; the preset's when unset |
