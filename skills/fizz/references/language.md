@@ -69,6 +69,7 @@ role[#id] instrument [attr=value …] : pattern
   - `chance=0–1`: each hit plays with this probability
   - `voicing=led|close|open|spread`: how `chords`/`pad` stack a chord (default `led`, the nearest inversion)
   - `glide=seconds`: how long a `~` slide takes (default 0.1)
+  - `intensity=0–1`: for games and apps. The layer plays only while the player's intensity dial (`<fizz-player intensity>`, `setIntensity`) is at or above this; below it, it fades out over a beat and stays in time, silent. A layer without it always plays, so keep a bed without it (`fizz check` warns when a section would be silent at 0). Cookbook 25
   - raw fx as `name=value`: `gain lpf hpf lpq room size delay pan crush shape attack release`, and the movement effects `lpenv lpattack lpdecay lpsustain lprelease chorus tremolo tremrate delaytime delayfeedback` (ranges in `instruments.md`, when to use each in `mix.md`)
 - **pattern**, after ` : `, on the same line (one bar, repeated) or as bar lines under it:
 

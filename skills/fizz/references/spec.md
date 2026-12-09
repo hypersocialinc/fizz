@@ -176,6 +176,7 @@ as is a phrase never used.
 | Glide into a note | `~5`, `glide=0.08` | `"~5"`, `"glide": 0.08` | `ScoreEvent.glide` seconds (default 0.1) |
 | One-way automation, several params | `ramp=hpf,200,6000 ramp=gain,0.2,0.9` | `"ramp": [{ "param": "hpf", "from": 200, "to": 6000 }, …]` | layer `ramp` (linear over the layer's bars in the section) |
 | Humanize, seeded | `humanize=0.3`, `seed 7` | `"humanize": 0.3`, `"seed": 7` | layer `humanize`, score `seed` |
+| Joins at an intensity (games, apps) | `intensity=0.5` | `"intensity": 0.5` | layer `intensity`: the player fades it in at or above that dial (0–1, default 1), out below, still scheduled; no Strudel equivalent (dropped on export) |
 | Voicing | `voicing=led\|open\|spread\|close` | `"voicing": "open"` | resolved into `ScoreEvent.midi` |
 | Slash chord: that chord tone in the bass | `chords: I V/3 vi IV` | `["I", "V/3", "vi", "IV"]` | chords/pad stack it lowest; a bass `x` plays it |
 | Key change per section | `section lift from=chorus key=B` | `{ "key": "B", "scale": "major" }` | section `key`/`scale`; `analyse` resolves pitches in it |
@@ -251,6 +252,7 @@ plays exactly as before. The engine card (`fizz-v1-the-engine-plays-it`) builds 
 | `W_PATTERN_BARS` | `sections[0].layers[0].pattern` | the pattern has 3 bars but the section is 4; it restarts mid-way |
 | `W_CHORD_BARS` | `sections[0].chords` | the chords cover 3 bars but the section is 4; the progression restarts mid-way |
 | `W_SILENT_LAYER` | `sections[0].layers[0].pattern` | the kick layer never plays; remove it or add hits |
+| `W_SILENT_AT_ZERO` | `sections[0].layers` | every layer in section "drop" has an intensity above 0, so at intensity 0 the section is silent; leave one layer without intensity= (or intensity=0) as the bed |
 | `W_NORMALISED` (v1) | `sections[0].layers[0].pattern` | "_" after a rest held nothing; it now rests |
 | `W_UNUSED` (v1) | `phrases` | phrase "a" is never used; use it as $a or remove it |
 

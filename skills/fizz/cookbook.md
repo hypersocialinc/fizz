@@ -437,3 +437,26 @@ section "echo" bars=4
   pad warm_pad : x___ ____ ____ ____
   kick 909_bd : x... x... x... x...
 ```
+
+## 25. Intensity layers
+
+How: `intensity=0.5` on a layer: it plays only while the player's intensity dial is at or above 0.5
+
+```fizz
+fizz score v1
+bpm 100
+key D minor
+
+# Intensity: a game or app turns one dial from 0 to 1 (<fizz-player intensity="0.3">,
+# player.setIntensity(0.8)). A layer with intensity=x plays only while the dial is at
+# or above x; it fades in or out over a beat and stays in time while silent. Keep a bed
+# without intensity= so the music never stops: here the pad and kick play at any dial.
+section "explore" bars=4
+  chords: i VI III VII
+  pad warm_pad : x___ ____ ____ ____
+  kick 909_bd : x... .... x... ....
+  hat 909_hh intensity=0.3 : x.x. x.x. x.x. x.x.
+  bass finger_bass intensity=0.5 : 1... ..1. .... 5,...
+  snare 909_sd intensity=0.7 : .... x... .... x...
+  lead saw_lead octave=4 intensity=0.9 : 5... 3... 1... .... | 6... 5... 3... ....
+```
