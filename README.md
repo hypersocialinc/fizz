@@ -17,13 +17,13 @@ Then ask your agent for a track: "make a lo-fi beat in Fizz", "write a trap loop
 ## Check a track
 
 ```sh
-npx @hypersocial/fizz check track.fizz
-npx @hypersocial/fizz analyse track.fizz
+npx fizzfm check track.fizz
+npx fizzfm analyse track.fizz
 ```
 
 ## Play it
 
-Embed a track on any web page with the [Fizz player](https://fizz.fm/player), or export it to Strudel with `npx @hypersocial/fizz export --strudel track.fizz`.
+Embed a track on any web page with the [Fizz player](https://fizz.fm/player), or export it to Strudel with `npx fizzfm export --strudel track.fizz`.
 
 ---
 
